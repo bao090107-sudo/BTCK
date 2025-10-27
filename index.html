@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tân Sài Gòn</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header bg-light">
+        <div class="container-fluid">
+            <nav class="navbar navbar-expand-lg navbar-dark p-0">
+                <a class="navbar-brand logo-ten" href="index.html">Tân Sài Gòn</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuChinh" aria-controls="menuChinh" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="menuChinh">
+                    <ul class="navbar-nav menu-danh-sach">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Trang Chủ</a>
+                        </li>
+                        
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="menuTour" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Tour Du Lịch
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="menuTour">
+                                <li><a class="dropdown-item" href="tour1.html">Tour Lịch Sử Sài Gòn</a></li>
+                                <li><a class="dropdown-item" href="tour2.html">Tour Ẩm Thực Đường Phố</a></li>
+                                <li><a class="dropdown-item" href="tour3.html">Tour Địa Đạo Củ Chi</a></li>
+                            </ul>
+                        </li>
+                        
+                        <li class="nav-item">
+                            <a class="nav-link" href="lienhe.html">Liên Hệ</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="video-background-container">
+        <video class="video-background-element" playsinline="playsinline" autoplay="autoplay" muted="muted" loop="loop">
+            <source src="./media/SG.mp4" type="video/mp4">
+            </video>
+        
+        <div class="video-content d-flex justify-content-center align-items-center">
+            <h1 class="tieu-de-lon text-white text-center">Khám Phá Sài Gòn Thời Đại Mới</h1>
+        </div>
+    </div>
+    
+    <main>
+        <div class="gioi-thieu-container container-fluid p-0">
+            <div class="row g-0">
+                <div class="col-lg-6 cot-trai-anh">
+                    <div class="anh-chinh" style="background-image: url(./media/Tân\ SG.jpg);">
+                        </div>
+                </div>
+                <div class="col-lg-6 cot-phai-noi-dung d-flex align-items-center">
+                    <div class="noi-dung-chu p-5">
+                        <h2 class="tieu-de-phu">Về Tân Sài Gòn</h2>
+                        <p class="gioi-thieu-mo-dau">
+                            Chào mừng bạn đến với Tân Sài Gòn, nơi giới thiệu các hành trình độc đáo khám phá một Thành phố Hồ Chí Minh mới. Từ những con hẻm cổ kính đến những tòa nhà chọc trời hiện đại, Sài Gòn luôn đầy cuốn hút để bạn khám phá. Hãy cùng chúng tôi bắt đầu chuyến phiêu lưu ngay hôm nay!
+                        </p>
+                        <p class="gioi-thieu-chi-tiet">
+                            Chúng tôi đã tuyển chọn những trải nghiệm du lịch tuyệt vời nhất, tập trung vào văn hóa, ẩm thực và các địa danh nổi tiếng. Đội ngũ hướng dẫn viên chuyên nghiệp sẽ đảm bảo chuyến đi của bạn không chỉ thú vị mà còn đầy đủ thông tin.
+                        </p>
+                        <a href="#khu-vuc-tour" class="btn btn-primary nut-kham-pha">Xem các Tour</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section id="khu-vuc-tour" class="container-fluid khu-vuc-tour py-5">
+            <h2 class="text-center mb-5 tieu-de-tour">Các Tour Du Lịch Nổi Bật</h2>
+            <div class="row g-4">
+                
+                <div class="col-md-4">
+                    <a href="tour1.html" class="the-tour-link">
+                        <div class="the-tour" data-tour-info="Khám phá Dinh Độc Lập, Bảo Tàng Chứng tích Chiến tranh và Bưu điện Thành phố. Hành trình tìm về lịch sử Sài Gòn.">
+                            <div class="anh-tour" style="background-image: url('anh-dinh-doc-lap.jpg');"></div>
+                            <div class="thong-tin-tour-overlay">
+                                <h3 class="tieu-de-tour-con">Tour Lịch Sử Sài Gòn</h3>
+                                <p class="mo-ta-tour">Thời lượng: 1 ngày | Giá: 950.000 VNĐ</p>
+                            </div>
+                            <div class="thong-tin-chi-tiet-hover">
+                                <p class="chi-tiet-text">Khám phá Dinh Độc Lập, Bảo Tàng Chứng tích Chiến tranh và Bưu điện Thành phố. Hành trình tìm về lịch sử Sài Gòn.</p>
+                                <span class="xem-chi-tiet">Xem Chi Tiết &rarr;</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-4">
+                    <a href="tour2.html" class="the-tour-link">
+                        <div class="the-tour" data-tour-info="Thưởng thức các món ăn đường phố nổi tiếng như Phở, Bánh Mì, Bún Thịt Nướng tại các khu chợ và hẻm ẩm thực.">
+                            <div class="anh-tour" style="background-image: url('anh-am-thuc.jpg');"></div>
+                            <div class="thong-tin-tour-overlay">
+                                <h3 class="tieu-de-tour-con">Tour Ẩm Thực Đường Phố</h3>
+                                <p class="mo-ta-tour">Thời lượng: 1 buổi tối | Giá: 700.000 VNĐ</p>
+                            </div>
+                            <div class="thong-tin-chi-tiet-hover">
+                                <p class="chi-tiet-text">Thưởng thức các món ăn đường phố nổi tiếng như Phở, Bánh Mì, Bún Thịt Nướng tại các khu chợ và hẻm ẩm thực.</p>
+                                <span class="xem-chi-tiet">Xem Chi Tiết &rarr;</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-4">
+                    <a href="tour3.html" class="the-tour-link">
+                        <div class="the-tour" data-tour-info="Tham quan Địa đạo Củ Chi và trải nghiệm không gian xanh của miệt vườn, tìm hiểu về cuộc sống địa phương.">
+                            <div class="anh-tour" style="background-image: url('anh-cu-chi.jpg');"></div>
+                            <div class="thong-tin-tour-overlay">
+                                <h3 class="tieu-de-tour-con">Tour Địa Đạo Củ Chi</h3>
+                                <p class="mo-ta-tour">Thời lượng: Nửa ngày | Giá: 650.000 VNĐ</p>
+                            </div>
+                            <div class="thong-tin-chi-tiet-hover">
+                                <p class="chi-tiet-text">Tham quan Địa đạo Củ Chi và trải nghiệm không gian xanh của miệt vườn, tìm hiểu về cuộc sống địa phương.</p>
+                                <span class="xem-chi-tiet">Xem Chi Tiết &rarr;</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+        <hr class="my-5">
+
+        <section id="thong-bao-lich-trinh" class="container-fluid py-5">
+            <div class="row g-5">
+                
+                <div class="col-lg-8">
+                    <h2 class="tieu-de-phan-phu mb-4">🔔 Tin Tức </h2>
+                    <div class="khu-vuc-tin-tuc">
+                        
+                        <div class="the-tin-tuc d-flex mb-4 p-3 bg-white shadow-sm">
+                            <div class="anh-tin-tuc" style="background-image: url('./media/HCMUE.jpg');"></div>
+                            <div class="noi-dung-tin-tuc ms-3">
+                                <h4 class="tieu-de-tin">Góc "Chụp Ảnh Thần Thánh" Ở Quận 5</h4>
+                                <p class="mo-ta-tin">Một địa điểm chụp ảnh lâu đời vô cùng nổi tiếng, thu hút giới trẻ check-in rầm rộ. Địa điểm này đặc biệt nhộn nhịp vào gần cuối năm, khi ngày tựu trường đến. Nên đi vào buổi sáng sớm để có ánh sáng đẹp nhất!</p>
+                                <span class="ngay-dang">Ngày đăng: 4/9/2025</span>
+                            </div>
+                        </div>
+
+                        <div class="the-tin-tuc d-flex mb-4 p-3 bg-white shadow-sm">
+                            <div class="anh-tin-tuc" style="background-image: url('./media/TCV.jpg');"></div>
+                            <div class="noi-dung-tin-tuc ms-3">
+                                <h4 class="tieu-de-tin">Thảo Cầm Viên" hồi sinh"</h4>
+                                <p class="mo-ta-tin">Hình ảnh Sơn Tùng MTP tham quan Thảo Cầm Viên được chính anh đăng tải trên Instagram đã thổi bùng lên phong trào đến Thảo Cầm Viên để check in giống Sếp của các con dân Genz.</p>
+                                <span class="ngay-dang">Ngày đăng: 18/10/2025</span>
+                            </div>
+                        </div>
+                        
+                        <a href="#" class="btn btn-outline-success mt-3">Xem Tất Cả Tin Tức &rarr;</a>
+                    </div>
+                </div>
+
+               <div class="col-lg-4">
+                    <h2 class="tieu-de-phan-phu mb-4">⏱️ Lịch Trình Khởi Hành</h2>
+                    <div class="khu-vuc-lich-trinh p-4 bg-white shadow-sm">
+                        
+                        <div class="thong-tin-lich-trinh mb-4 pb-3 border-bottom">
+                            <h5 class="ten-tour-lich-trinh text-success">Tour Lịch Sử Sài Gòn (1 Ngày)</h5>
+                            <p><strong>🕒 Thời Gian:</strong> Thứ Ba, Thứ Năm, Thứ Bảy (7:30 sáng)</p>
+                            <p class="mb-0">
+                                <strong>📍 Địa Điểm:</strong> 
+                                <a href="https://maps.app.goo.gl/YourMapLink1" target="_blank" class="dia-chi-map">
+                                    Nhà hát Lớn TP.HCM (Quận 1)
+                                </a>
+                            </p>
+                        </div>
+
+                        <div class="thong-tin-lich-trinh mb-4 pb-3 border-bottom">
+                            <h5 class="ten-tour-lich-trinh text-success">Tour Ẩm Thực Đường Phố (Buổi Tối)</h5>
+                            <p><strong>🕒 Thời Gian:</strong> Hàng Đêm (18:00 tối)</p>
+                            <p class="mb-0">
+                                <strong>📍 Địa Điểm:</strong> 
+                                <a href="https://maps.app.goo.gl/YourMapLink2" target="_blank" class="dia-chi-map">
+                                    Chợ Bến Thành (Cổng chính)
+                                </a>
+                            </p>
+                        </div>
+                        
+                        <div class="thong-tin-lich-trinh">
+                            <h5 class="ten-tour-lich-trinh text-success">Tour Địa Đạo Củ Chi (Nửa Ngày)</h5>
+                            <p><strong>🕒 Thời Gian:</strong> Thứ Tư, Chủ Nhật (6:00 sáng)</p>
+                            <p class="mb-0">
+                                <strong>📍 Địa Điểm:</strong> 
+                                <a href="https://maps.app.goo.gl/YourMapLink3" target="_blank" class="dia-chi-map">
+                                    Công viên 23/9 (Cổng Phạm Ngũ Lão)
+                                </a>
+                            </p>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p>&copy; 2025 Tân Sài Gòn.</p>
+            <p>Địa chỉ: </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

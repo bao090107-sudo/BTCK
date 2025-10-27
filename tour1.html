@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour Lịch Sử Sài Gòn - Sài Gòn Travel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    
+
+</head>
+<body>
+
+    <header class="header bg-light">
+        <div class="container-fluid">
+            <nav class="navbar navbar-expand-lg navbar-dark p-0">
+                <a class="navbar-brand logo-ten" href="index.html">Sài Gòn Travel</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuChinh" aria-controls="menuChinh" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="menuChinh">
+                    <ul class="navbar-nav menu-danh-sach">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Trang Chủ</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle active" aria-current="page" href="#" id="menuTour" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Tour Du Lịch
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="menuTour">
+                                <li><a class="dropdown-item active" href="tour1.html">Tour Lịch Sử Sài Gòn</a></li>
+                                <li><a class="dropdown-item" href="tour2.html">Tour Ẩm Thực Đường Phố</a></li>
+                                <li><a class="dropdown-item" href="tour3.html">Tour Địa Đạo Củ Chi</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="lienhe.html">Liên Hệ</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="video-background-container" style="height: 50vh;">
+        <div class="video-background-element" style="background-image: url('banner-tour1.jpg'); background-size: cover; background-position: center; filter: none;"></div>
+        
+        <div class="video-content d-flex justify-content-center align-items-center">
+            <h1 class="tieu-de-lon text-white text-center">Tour Lịch Sử Sài Gòn (1 Ngày)</h1>
+        </div>
+    </div>
+    
+    <main class="tour-detail-container container py-5">
+        <div class="row g-5">
+            
+            <div class="col-lg-8">
+                <div class="breadcrumb mb-4">
+                    <a href="index.html">Trang Chủ</a> / <a href="#">Tour Du Lịch</a> / Tour Lịch Sử
+                </div>
+                
+                <h2 class="tieu-de-phu mb-3">Trải Nghiệm Độc Đáo: Hành Trình Về Nguồn Cội</h2>
+                <p class="gioi-thieu-mo-dau">
+                    Tour Lịch Sử Sài Gòn là hành trình 1 ngày đưa bạn khám phá những địa danh quan trọng, nơi lưu giữ ký ức và dấu ấn văn hóa của thành phố qua các thời kỳ. Từ kiến trúc Pháp cổ kính đến các di tích lịch sử hiện đại.
+                </p>
+
+                <div class="row mb-4">
+                    <div class="col-6 mb-3"><img src="anh-dinh-doc-lap.jpg" class="img-fluid border" alt="Dinh Độc Lập"></div>
+                    <div class="col-6 mb-3"><img src="anh-buu-dien.jpg" class="img-fluid border" alt="Bưu điện Thành phố"></div>
+                </div>
+
+                <ul class="nav nav-tabs tour-tabs mb-4" id="tourTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="tongquan-tab" data-bs-toggle="tab" data-bs-target="#tongquan" type="button" role="tab" aria-controls="tongquan" aria-selected="true">Tổng Quan</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="lichtrinh-tab" data-bs-toggle="tab" data-bs-target="#lichtrinh" type="button" role="tab" aria-controls="lichtrinh" aria-selected="false">Chương Trình Tour</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="khoidiem-tab" data-bs-toggle="tab" data-bs-target="#khoidiem" type="button" role="tab" aria-controls="khoidiem" aria-selected="false">Lịch Khởi Hành & Giá</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="luuy-tab" data-bs-toggle="tab" data-bs-target="#luuy" type="button" role="tab" aria-controls="luuy" aria-selected="false">Thông Tin Cần Lưu Ý</button>
+                    </li>
+                </ul>
+
+                <div class="tab-content" id="tourTabsContent">
+                    <div class="tab-pane fade show active" id="tongquan" role="tabpanel" aria-labelledby="tongquan-tab">
+                        <h4 class="text-success">Tour Trọn Gói Bao Gồm:</h4>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <ul>
+                                    <li><i class="fas fa-check-circle text-success me-2"></i> Xe vận chuyển (theo chương trình)</li>
+                                    <li><i class="fas fa-check-circle text-success me-2"></i> Vé tham quan (các điểm đã ghi)</li>
+                                    <li><i class="fas fa-check-circle text-success me-2"></i> 1 bữa trưa tại nhà hàng địa phương</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <ul>
+                                    <li><i class="fas fa-check-circle text-success me-2"></i> Hướng dẫn viên địa phương</li>
+                                    <li><i class="fas fa-check-circle text-success me-2"></i> Bảo hiểm du lịch trọn gói</li>
+                                    <li><i class="fas fa-check-circle text-success me-2"></i> Nước suối (2 chai/ngày)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane fade" id="lichtrinh" role="tabpanel" aria-labelledby="lichtrinh-tab">
+                        <div class="accordion" id="chuongTrinhTour">
+                            
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingOne">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                        NGÀY 1: KHÁM PHÁ TRUNG TÂM LỊCH SỬ
+                                    </button>
+                                </h2>
+                                <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#chuongTrinhTour">
+                                    <div class="accordion-body">
+                                        <p><strong>07:30 - 08:00:</strong> Tập trung tại **Nhà hát Lớn TP.HCM**. Khởi hành.</p>
+                                        <p><strong>08:30 - 10:30:</strong> Tham quan **Dinh Độc Lập**, tìm hiểu về kiến trúc và ý nghĩa lịch sử.</p>
+                                        <p><strong>10:45 - 12:00:</strong> Thăm **Bảo Tàng Chứng tích Chiến tranh** (nếu khách yêu cầu) hoặc **Bảo tàng TP.HCM**.</p>
+                                        <p><strong>12:30 - 13:30:</strong> Ăn trưa tại nhà hàng đặc trưng Sài Gòn.</p>
+                                        <p><strong>14:30 - 16:30:</strong> Thăm quan các công trình kiến trúc Pháp: **Nhà thờ Đức Bà** và **Bưu điện Thành phố**.</p>
+                                        <p><strong>17:00:</strong> Kết thúc tour tại điểm xuất phát. Tạm biệt quý khách.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="khoidiem" role="tabpanel" aria-labelledby="khoidiem-tab">
+                        <table class="table table-striped table-bordered">
+                            <thead class="bg-success text-white">
+                                <tr>
+                                    <th>Ngày Khởi Hành</th>
+                                    <th>Thời Gian</th>
+                                    <th>Giá (Người lớn)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Thứ Ba, Thứ Năm, Thứ Bảy</td>
+                                    <td>07:30 sáng</td>
+                                    <td class="text-danger">950.000 VNĐ</td>
+                                </tr>
+                                <tr>
+                                    <td>Khởi hành riêng</td>
+                                    <td>Theo yêu cầu</td>
+                                    <td>Liên hệ</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="tab-pane fade" id="luuy" role="tabpanel" aria-labelledby="luuy-tab">
+                        <h4 class="text-danger">Lưu Ý Quan Trọng:</h4>
+                        <ul>
+                            <li>Yêu cầu mặc trang phục lịch sự khi tham quan Dinh Độc Lập và Nhà thờ Đức Bà.</li>
+                            <li>Giá tour không bao gồm chi phí cá nhân và thuế VAT.</li>
+                            <li>Trẻ em dưới 5 tuổi miễn phí (ngồi chung với bố mẹ).</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div> <div class="col-lg-4">
+                <div class="khu-vuc-dat-tour p-4 bg-light shadow-sm sticky-top" style="top: 20px;">
+                    <h4 class="tieu-de-phu mb-3 text-center">Lịch Trình & Giá Tour</h4>
+                    
+                    <div class="gia-hien-tai text-center mb-4 p-3 bg-success text-white rounded">
+                        <p class="mb-1">Giá từ:</p>
+                        <h2 class="mb-0">950.000 <span style="font-size: 1rem;">VNĐ/khách</span></h2>
+                    </div>
+
+                    <form>
+                        <div class="mb-3">
+                            <label for="hoTen" class="form-label">Họ và Tên người đặt</label>
+                            <input type="text" class="form-control" id="hoTen" placeholder=" " required>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="soDienThoai" class="form-label">Số Điện Thoại</label>
+                            <input type="tel" class="form-control" id="soDienThoai" placeholder=" " pattern="[0-9]{10,11}" required>
+                            <small class="form-text text-muted">Vui lòng nhập số điện thoại hợp lệ.</small>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="soCCCD" class="form-label">Số CCCD</label>
+                            <input type="text" class="form-control" id="soCCCD" placeholder=" ">
+                        </div>
+                        <div class="mb-3">
+                            <label for="soNguoiLon" class="form-label">Người lớn (> 10 tuổi)</label>
+                            <input type="number" class="form-control" id="soNguoiLon" value="1" min="1">
+                        </div>
+                        <div class="mb-3">
+                            <label for="soTreEm" class="form-label">Trẻ em (2 - 10 tuổi)</label>
+                            <input type="number" class="form-control" id="soTreEm" value="0" min="0">
+                        </div>
+                        <div class="mb-4">
+                            <label for="ngayKhoiHanh" class="form-label">Chọn Ngày Khởi Hành</label>
+                            <input type="date" class="form-control" id="ngayKhoiHanh" required>
+                        </div>
+                        <button type="submit" class="btn btn-danger w-100 btn-lg">YÊU CẦU ĐẶT TOUR</button>
+                    </form>
+                </div>
+            </div> </div>
+        
+        <hr class="my-5">
+
+        <section class="khu-vuc-tour-lien-quan py-4">
+            <h2 class="tieu-de-phan-phu mb-4 text-center">Các Tour Du Lịch Khác</h2>
+            <div class="row g-4 khu-vuc-lien-quan">
+                
+                <div class="col-md-6">
+                    <a href="tour2.html" class="the-tour-link">
+                        <div class="the-tour" data-tour-info="Thưởng thức các món ăn đường phố nổi tiếng.">
+                            <div class="anh-tour" style="background-image: url('anh-am-thuc.jpg');"></div>
+                            <div class="thong-tin-tour-overlay">
+                                <h3 class="tieu-de-tour-con">Tour Ẩm Thực Đường Phố</h3>
+                                <p class="mo-ta-tour">Giá: 700.000 VNĐ | Xem chi tiết &rarr;</p>
+                            </div>
+                            <div class="thong-tin-chi-tiet-hover">
+                                <p class="chi-tiet-text">Thưởng thức các món ăn đường phố nổi tiếng Sài Gòn.</p>
+                                <span class="xem-chi-tiet">Xem Chi Tiết &rarr;</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-6">
+                    <a href="tour3.html" class="the-tour-link">
+                        <div class="the-tour" data-tour-info="Tham quan Địa đạo Củ Chi và trải nghiệm miệt vườn.">
+                            <div class="anh-tour" style="background-image: url('anh-cu-chi.jpg');"></div>
+                            <div class="thong-tin-tour-overlay">
+                                <h3 class="tieu-de-tour-con">Tour Địa Đạo Củ Chi</h3>
+                                <p class="mo-ta-tour">Giá: 650.000 VNĐ | Xem chi tiết &rarr;</p>
+                            </div>
+                            <div class="thong-tin-chi-tiet-hover">
+                                <p class="chi-tiet-text">Tham quan Địa đạo Củ Chi và trải nghiệm không gian xanh của miệt vườn.</p>
+                                <span class="xem-chi-tiet">Xem Chi Tiết &rarr;</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p>&copy; 2024 Sài Gòn Travel. Thiết kế bởi Bạn.</p>
+            <p>Địa chỉ: 123 Đường Du Lịch, Quận 1, TP.HCM | Email: info@saigontravel.com</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
