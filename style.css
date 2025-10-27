@@ -1,33 +1,27 @@
-/* Thiết lập chung */
 body {
     font-family: 'Roboto', sans-serif;
     color: #333;
-    background-color: #f8f8f8; /* Nền nhẹ nhàng */
+    background-color: #f8f8f8; 
 }
-
-/* Header/Navigation */
 .header {
-    /* Đặt header lên trên video */
     position: absolute;
     top: 0;
     left: 0;
     right: 0;
-    z-index: 1050; /* Z-index cao hơn video */
-    background-color: rgba(255, 255, 255, 0.1) !important; /* Hơi trong suốt */
+    z-index: 1050;
+    background-color: rgba(255, 255, 255, 0.1) !important; 
     border-bottom: none;
 }
-
 .navbar-light .navbar-nav .nav-link {
-    color: white !important; /* Chữ menu trắng để nổi bật trên video */
+    color: white !important; 
     font-weight: 500;
     margin-left: 15px;
     transition: color 0.3s ease;
-    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.6); /* Đổ bóng nhẹ cho dễ đọc */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.6); 
 }
-
 .navbar-light .navbar-nav .nav-link:hover, 
 .navbar-light .navbar-nav .nav-link.active {
-    color: #ffc107 !important; /* Màu vàng nổi bật khi hover */
+    color: #ffc107 !important; 
 }
 .nav-item:hover {
     background-color: #004d40;
@@ -39,32 +33,25 @@ body {
     color: white !important; 
     text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
 }
-
-/* Style cho Dropdown menu (Tour) */
 .dropdown-menu {
-    background-color: rgba(0, 77, 64, 0.95); /* Nền xanh đậm trong suốt */
+    background-color: rgba(0, 77, 64, 0.95); 
     border: none;
     border-radius: 0;
 }
-
 .dropdown-item {
     color: white;
     transition: background-color 0.3s;
 }
-
 .dropdown-item:hover {
-    background-color: #009688; /* Màu xanh sáng hơn khi hover */
+    background-color: #009688; 
     color: white;
 }
-
-/* Khu Vực Video Background */
 .video-background-container {
     position: relative;
     width: 100%;
-    height: 100vh; /* Chiếm toàn bộ chiều cao màn hình */
+    height: 100vh; 
     overflow: hidden;
 }
-
 .video-background-element {
     position: absolute;
     top: 50%;
@@ -73,99 +60,79 @@ body {
     min-height: 100%;
     width: auto;
     height: auto;
-    z-index: 1; /* Nằm sau content */
+    z-index: 1;
     transform: translate(-50%, -50%);
-    /* Làm mờ video để text dễ đọc hơn */
     filter: brightness(60%); 
 }
-
 .video-content {
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    z-index: 5; /* Nằm trên video */
-    /* Tạo lớp phủ đen mờ nếu video quá sáng */
+    z-index: 5;
     background: rgba(0, 0, 0, 0.2); 
 }
-
 .tieu-de-lon {
     font-family: 'Playfair Display', serif;
     font-size: 4rem;
     font-weight: 700;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
-    margin-top: 100px; /* Đẩy xuống khỏi header */
+    margin-top: 100px;
 }
-
-/* Khu Vực Giới Thiệu Chính (Bắt đầu ngay sau video) */
 .gioi-thieu-container {
     background-color: #fff;
 }
-
 .tieu-de-phu {
     font-family: 'Playfair Display', serif;
     font-size: 2.5rem;
     color: #004d40;
     margin-bottom: 20px;
 }
-/* Kế thừa các style còn lại từ bản cũ */
-
 .cot-trai-anh {
     min-height: 500px; 
 }
-
 .anh-chinh {
     background-size: cover;
     background-position: center;
     min-height: 500px;
     height: 90%; 
     margin: 10px;
-    border: 5px solid #00332c; /* Viền xám nhạt dày 5px */
+    border: 5px solid #00332c; 
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-    border-radius: 8px; /* Bo góc nhẹ */
+    border-radius: 8px; 
 }
-
 .cot-phai-noi-dung {
     padding: 0;
 }
-
 .noi-dung-chu {
     max-width: 600px;
 }
-
 .gioi-thieu-mo-dau {
     font-size: 1.1rem;
     line-height: 1.6;
 }
-
 .nut-kham-pha {
     background-color: #004d40;
     border-color: #004d40;
     transition: background-color 0.3s;
 }
-
 .nut-kham-pha:hover {
     background-color: #00796b;
     border-color: #00796b;
 }
-
-/* Khu Vực Tour Du Lịch (Giữ nguyên) */
 .khu-vuc-tour {
     background-color: #f0f0f0; 
 }
-
 .tieu-de-tour {
     font-family: 'Playfair Display', serif;
     color: #004d40;
 }
-
 .the-tour-link {
     text-decoration: none;
     color: inherit;
     display: block;
 }
-
 .the-tour {
     position: relative;
     overflow: hidden;
@@ -174,18 +141,15 @@ body {
     box-shadow: 0 4px 8px rgba(0,0,0,0.1);
     transition: box-shadow 0.3s;
 }
-
 .the-tour:hover {
     box-shadow: 0 8px 16px rgba(0,0,0,0.2);
 }
-
 .anh-tour {
     background-size: cover;
     background-position: center;
     height: 100%;
     transition: transform 0.5s ease;
 }
-
 .thong-tin-tour-overlay {
     position: absolute;
     bottom: 0;
@@ -196,12 +160,10 @@ body {
     color: white;
     transition: background-color 0.3s;
 }
-
 .tieu-de-tour-con {
     font-size: 1.5rem;
     margin-bottom: 5px;
 }
-
 .thong-tin-chi-tiet-hover {
     position: absolute;
     top: 0;
@@ -220,31 +182,25 @@ body {
     transition: opacity 0.5s ease;
     z-index: 10;
 }
-
 .the-tour:hover .thong-tin-chi-tiet-hover {
     opacity: 1; 
 }
 .anh-tin-tuc {
     min-width: 120px;
-    width: 120px; /* Chiều rộng cố định */
-    height: 120px; /* Chiều cao cố định */
-    background-size: cover; /* Đảm bảo ảnh phủ hết khối */
-    background-position: center; /* Căn giữa ảnh */
+    width: 120px;
+    height: 120px; 
+    background-size: cover;
+    background-position: center; 
     border-radius: 4px;
     flex-shrink: 0; 
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-    /* ... (Phần viền) ... */
 }
 .the-tour:hover .anh-tour {
     transform: scale(1.05); 
 }
-
-/* Footer (Giữ nguyên) */
 .footer {
     background-color: #00332c !important; 
 }
-
-/* Media Queries cho Responsive */
 @media (max-width: 992px) {
     .cot-trai-anh, .anh-chinh {
         min-height: 300px;
@@ -255,7 +211,6 @@ body {
     .tieu-de-lon {
         font-size: 3rem;
     }
-    /* Chỉnh lại header khi màn hình nhỏ */
     .header {
         position: relative;
         background-color: #004d40 !important;
@@ -269,46 +224,38 @@ body {
         text-shadow: none;
     }
     .video-background-container {
-        height: 50vh; /* Giảm chiều cao video trên mobile */
+        height: 50vh; 
     }
 }
 .khu-vuc-lich-trinh {
     border-radius: 8px;
-    background-color: #e8f5e9 !important; /* Nền xanh lá nhạt */
+    background-color: #e8f5e9 !important;
 }
-
 .thong-tin-lich-trinh {
     padding-bottom: 15px;
 }
-
 .ten-tour-lich-trinh {
     font-weight: 700;
     color: #004d40 !important;
     margin-bottom: 8px;
 }
-
 .thong-tin-lich-trinh p {
     font-size: 0.95rem;
     margin-bottom: 5px;
 }
-
 .thong-tin-lich-trinh strong {
-    color: #388e3c; /* Màu xanh lá cây */
+    color: #388e3c; 
 }
-
-/* Style cho Địa Chỉ Map */
 .dia-chi-map {
-    color: #00796b; /* Màu xanh teal nổi bật */
+    color: #00796b; 
     text-decoration: underline;
     font-weight: 500;
     transition: color 0.3s;
 }
-
 .dia-chi-map:hover {
-    color: #004d40; /* Màu đậm hơn khi hover */
+    color: #004d40;
     text-decoration: none;
 }
- /* CSS riêng cho trang chi tiết tour nếu cần, nếu không, dùng style.css */
 .tour-detail-container { 
     margin-top: 100px; 
 }
@@ -323,53 +270,47 @@ body {
 }
 .khu-vuc-lien-quan .the-tour-link { 
     height: 300px; 
-} /* Điều chỉnh kích thước tour liên quan */
- /* CSS riêng cho trang liên hệ */
-.contact-content-container { margin-top: 100px; }
+} 
+.contact-content-container { 
+    margin-top: 100px; 
+}
 .contact-info-block { 
     padding: 30px; background-color: #e8f5e9; border-radius: 8px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
 }
 .form-yeu-cau { 
     padding: 40px; background-color: #f0f0f0; border-radius: 8px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
-}
-        
-        /* === BẮT ĐẦU CẢI THIỆN KHU VỰC NHÂN VIÊN === */
-        
+}       
 .khu-vuc-nhan-vien {
     text-align: center;
 }        
-        /* Tùy chỉnh cột cho 5 người - Cần thêm CSS sau để hoạt động */
 .col-lg-1-5 {
     flex: 0 0 auto;
-    width: 20%; /* 100% / 5 = 20% */
+    width: 20%;
 }
-        
 .the-nhan-vien {
     background-color: white;
     padding: 20px;
-    border-radius: 12px; /* Bo góc mềm mại hơn */
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); /* Đổ bóng rõ ràng hơn */
+    border-radius: 12px; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); 
     transition: transform 0.3s, box-shadow 0.3s;
     height: 100%; 
-    display: flex; /* Dùng flexbox để căn chỉnh nội dung */
+    display: flex; 
     flex-direction: column;
-    justify-content: space-between; /* Đẩy nội dung ra xa nhau */
+    justify-content: space-between; 
 }
-
 .the-nhan-vien:hover {
-    transform: translateY(-8px); /* Nổi lên nhiều hơn */
+    transform: translateY(-8px); 
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
 }
 .anh-nhan-vien {
-    width: 120px; /* Kích thước nhỏ lại, đẹp hơn */
+    width: 120px; 
     height: 120px;
     border-radius: 50%;
     object-fit: cover;
-    margin: 0 auto 15px; /* Căn giữa */
-    border: 4px solid #00796b; /* Viền xanh teal */
-    box-shadow: 0 0 0 2px rgba(0, 121, 107, 0.3); /* Thêm viền ngoài mờ */
+    margin: 0 auto 15px;
+    border: 4px solid #00796b;
+    box-shadow: 0 0 0 2px rgba(0, 121, 107, 0.3); 
 }
-        
 .ten-nhan-vien {
     font-family: 'Playfair Display', serif;
     font-weight: 700;
@@ -377,36 +318,31 @@ body {
     font-size: 1.3rem;
     margin-bottom: 5px;
 }
-
 .chuc-vu {
     font-size: 0.95rem;
     color: #777;
     margin-bottom: 15px;
 }
-        
 .sdt-nhan-vien {
     color: #388e3c;
     font-weight: 700;
     font-size: 1.1rem;
     border-top: 1px solid #eee;
     padding-top: 10px;
-    margin-top: auto; /* Đẩy xuống dưới cùng */
+    margin-top: auto;
 }
-        /* Responsive cho 5 cột trên màn hình nhỏ */
 @media (max-width: 991px) {
     .col-lg-1-5 {
-        width: 33.333%; /* 3 cột trên tablet */
+        width: 33.333%; 
     }
 }
 @media (max-width: 767px) {
     .col-lg-1-5 {
-        width: 50%; /* 2 cột trên mobile */
+        width: 50%;
     }
 }
 @media (max-width: 576px) {
     .col-lg-1-5 {
-        width: 100%; /* 1 cột trên mobile siêu nhỏ */
+        width: 100%; 
     }
 }
-        
-        /* === KẾT THÚC CẢI THIỆN === */
