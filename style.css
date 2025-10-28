@@ -346,3 +346,14 @@ body {
         width: 100%; 
     }
 }
+.map-responsive{
+    width: 100%;
+    height: 250px;
+    max-width: 100%;
+    display: block;
+}
+@media( max-width: 576px){
+    .map-responsive{
+        height: 200px;
+    }
+}
